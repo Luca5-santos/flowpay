@@ -43,3 +43,7 @@ CRM de gestão comercial: acompanhar contato → oportunidade → proposta → p
 2. Aceitar mobile/desktop, impressão e Auth de ponta a ponta no ambiente de teste, com isolamento entre contas, e conferir comportamento do roteamento nas URLs diretas do Pages.
 3. Confirmar necessidade de paginação, imutabilidade das propostas, equipe e ciclo de exclusão/privacidade. Pagamentos, caixa, estoque, cobranças recorrentes e modo offline não são entregas atuais.
 4. Se outra IA assumir, leia este arquivo, os documentos relacionados e o diff da base. Declare hipótese, próximo lote, teste, resultado e limitações; registre decisões e estados no mesmo PR. Não reabra melhorias, merges ou publicação sem orientação de Lucas.
+
+## Manual da aplicação
+
+[Como usar a aplicação e quais são os limites atuais](docs/MANUAL-DE-USO.md).
